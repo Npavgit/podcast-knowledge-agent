@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+chroma_db/
+*.mp3
+*.wav
+*.m4a
+.DS_Store
+venv/
+.venv/

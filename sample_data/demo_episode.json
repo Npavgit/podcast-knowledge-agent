@@ -1,0 +1,21 @@
+{
+  "episode_id": "demo",
+  "title": "Sample episode: Shipping AI agents in production",
+  "disclaimer": "This transcript is fabricated sample content written for this demo, not a transcript of a real broadcast or a real person. It exists so visitors can try the agent immediately without uploading their own audio.",
+  "segments": [
+    {"start": 0.0, "end": 8.0, "text": "Host: Welcome back to the show. Today we're talking about AI agents and what they mean for how software gets built. My guest has spent the last two years shipping agentic systems in production."},
+    {"start": 8.0, "end": 20.0, "text": "Guest: Thanks for having me. The biggest shift I've seen is that agents aren't just chatbots anymore, they're calling tools, checking their own work, and handling multi step tasks end to end."},
+    {"start": 20.0, "end": 34.0, "text": "Host: Let's start with cost, because a lot of teams get surprised by what it takes to run agents at scale. What did you learn there?"},
+    {"start": 34.0, "end": 52.0, "text": "Guest: Honestly, the big lesson was pricing. We tried three different approaches, flat rate, tiered, and eventually usage based pricing, which cut our churn significantly because customers only paid for what they actually used."},
+    {"start": 52.0, "end": 66.0, "text": "Host: That's a good segue into retrieval. You mentioned agents calling tools, how do you make sure they're pulling the right context?"},
+    {"start": 66.0, "end": 86.0, "text": "Guest: Retrieval quality mattered more than model choice, honestly. Getting chunk size and overlap right made a bigger difference than switching from one large language model to another."},
+    {"start": 86.0, "end": 102.0, "text": "Host: What about onboarding new engineers onto these systems, is that harder than traditional software?"},
+    {"start": 102.0, "end": 122.0, "text": "Guest: It's different, not necessarily harder. New engineers need to think in terms of prompts, evaluations, and guardrails, not just functions and classes. We built an internal playbook that cut ramp up time from six weeks to about two."},
+    {"start": 122.0, "end": 138.0, "text": "Host: Any advice for someone early in their career who wants to break into this space?"},
+    {"start": 138.0, "end": 158.0, "text": "Guest: Build something end to end, even something small. A tiny retrieval pipeline over your own notes teaches you more about retrieval and evaluation than any course. Ship it, break it, fix it."},
+    {"start": 158.0, "end": 172.0, "text": "Host: Last question, where do you see agentic systems in the next two years?"},
+    {"start": 172.0, "end": 192.0, "text": "Guest: I think the boring parts win. Reliability, guardrails, and observability will matter more than flashy demos. The teams that treat agents like production software, not toys, are the ones still running them in two years."},
+    {"start": 192.0, "end": 200.0, "text": "Host: Great note to end on. Thanks so much for joining us today."},
+    {"start": 200.0, "end": 205.0, "text": "Guest: Thanks for having me."}
+  ]
+}
